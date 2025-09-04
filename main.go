@@ -7,10 +7,12 @@ func main() {
 
 	var userName string
 
+	var tik uint = 10
+
 	fmt.Println("Enter Username")
 
 	fmt.Scan(&userName)
 
-	fmt.Printf("User %v name", userName)
+	fmt.Printf("User %v name %v", userName, tik)
 
 }
