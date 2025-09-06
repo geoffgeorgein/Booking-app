@@ -8,7 +8,7 @@ func main() {
 	var userName string
 
 	var tik uint = 10
-
+	// jkk
 	fmt.Println("Enter Username")
 
 	fmt.Scan(&userName)
